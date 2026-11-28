@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje al presionar Enter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Lista de tareas rápidas</h1>
+
+        <!-- Input donde se escribe la tarea -->
+        <input
+        type="text"
+        id="entradaTarea"
+        class="entrada"
+        placeholder="Escribe una tarea"
+        autocomplete="off"
+        />
+
+        <!-- Área donde aparece el resultado -->
+        <div id="resultado" class="resultado">
+            <p class="vacio">Aún no hay tareas. Escribe una y presiona Enter.</p>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
