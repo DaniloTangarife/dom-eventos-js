@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificador de contraseña</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Verificador de contraseña</h1>
+
+    <label for="password" class="etiqueta">Contraseña:</label>
+    <input
+      type="password"
+      id="password"
+      class="entrada"
+      placeholder="Escribe tu contraseña"
+      autocomplete="new-password"
+    />
+
+    <!-- Texto de ayuda que va a cambiar -->
+    <p id="ayuda" class="ayuda">
+      Escribe una contraseña para ver su nivel de seguridad.
+    </p>
+
+    <!-- Barra de progreso opcional -->
+    <div class="barra-contenedor">
+      <div id="barra" class="barra"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

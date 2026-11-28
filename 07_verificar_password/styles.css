@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: #f4f6fb;
+}
+
+.contenedor {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.etiqueta {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.entrada {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.entrada:focus {
+  border-color: #2563eb;
+}
+
+/* ===== Texto de ayuda ===== */
+.ayuda {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #6b7280;
+  min-height: 1.4em;      /* evita saltos de layout al cambiar el texto */
+  transition: color 0.25s ease;
+}
+
+/* Colores según el estado */
+.ayuda.corta     { color: #dc2626; }  /* rojo */
+.ayuda.aceptable { color: #d97706; }  /* ámbar/amarillo oscuro */
+.ayuda.fuerte    { color: #16a34a; }  /* verde */
+
+/* ===== Barra de progreso ===== */
+.barra-contenedor {
+  margin-top: 12px;
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barra {
+  height: 100%;
+  width: 0;
+  background: #9ca3af;
+  border-radius: 999px;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.barra.corta     { background: #dc2626; }
+.barra.aceptable { background: #d97706; }
+.barra.fuerte    { background: #16a34a; }
