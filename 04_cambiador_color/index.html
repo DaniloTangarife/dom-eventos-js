@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiador de color</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Cambiador de color</h1>
+
+        <!-- Selector de color -->
+        <label for="selectorColor" class="etiqueta">Elige un color de fondo:</label>
+        <select id="selectorColor" class="selector">
+            <option value="azul">Azul</option>
+            <option value="verde">Verde</option>
+            <option value="amarillo">Amarillo</option>
+            <option value="rosa">Rosa</option>
+        </select>
+
+        <!-- Tarjeta que va a cambiar de color -->
+         <div id="tarjeta" class="tarjeta">
+            <h2 class="tarjeta-titulo">Mi tarjeta</h2>
+            <p class="tarjeta-texto">
+                Este texto no cambia. Solo cambia el fondo de la tarjeta
+                cuando eliges un color en el selector de arriba.
+            </p>
+         </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
