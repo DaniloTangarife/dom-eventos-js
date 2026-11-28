@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: #f4f6fb;
+}
+
+.contenedor {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.etiqueta {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 6px;
+  margin-top: 12px;
+}
+
+.entrada {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.entrada:focus {
+  border-color: #2563eb;
+}
+
+/* Borde rojo si el campo tiene un error */
+.entrada.error {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* ===== Resultado ===== */
+.resultado {
+  margin-top: 22px;
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.vacio {
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+/* Clases para el resultado según el rango */
+.resultado.bajo {
+  background: #dbeafe;
+  border-color: #3b82f6;
+  color: #1e3a8a;
+}
+
+.resultado.normal {
+  background: #dcfce7;
+  border-color: #22c55e;
+  color: #14532d;
+}
+
+.resultado.sobrepeso {
+  background: #fef9c3;
+  border-color: #eab308;
+  color: #713f12;
+}
+
+.resultado.obesidad {
+  background: #fee2e2;
+  border-color: #dc2626;
+  color: #7f1d1d;
+}
+
+.resultado .imc-numero {
+  font-size: 1.4rem;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.resultado .imc-categoria {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Mensaje de error (cuando faltan datos) */
+.resultado.mensaje-error {
+  background: #fef2f2;
+  border-color: #dc2626;
+  color: #991b1b;
+  font-size: 0.95rem;
+}
