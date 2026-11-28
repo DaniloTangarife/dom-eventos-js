@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjeta de perfil en vivo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="layout">
+
+    <!-- ===== Formulario ===== -->
+    <section class="formulario">
+      <h1>Edita tu perfil</h1>
+
+      <label for="inputNombre" class="etiqueta">Nombre:</label>
+      <input
+        type="text"
+        id="inputNombre"
+        class="entrada"
+        placeholder="Ej: Ana Gómez"
+        autocomplete="off"
+      />
+
+      <label for="inputProfesion" class="etiqueta">Profesión:</label>
+      <input
+        type="text"
+        id="inputProfesion"
+        class="entrada"
+        placeholder="Ej: Desarrolladora Frontend"
+        autocomplete="off"
+      />
+
+      <label for="inputFoto" class="etiqueta">URL de la foto:</label>
+      <input
+        type="url"
+        id="inputFoto"
+        class="entrada"
+        placeholder="https://..."
+        autocomplete="off"
+      />
+    </section>
+
+    <!-- ===== Tarjeta de perfil ===== -->
+    <section class="tarjeta" id="tarjeta">
+      <img
+        id="fotoPerfil"
+        class="foto"
+        src="https://i.pravatar.cc/200?img=12"
+        alt="Foto de perfil"
+      />
+      <h2 id="nombreMostrado" class="nombre">Tu nombre</h2>
+      <p id="profesionMostrada" class="profesion">Tu profesión</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
