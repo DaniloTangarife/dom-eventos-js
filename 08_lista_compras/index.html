@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de compras</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Lista de compras</h1>
+
+    <!-- Zona de entrada -->
+    <div class="fila-entrada">
+      <input
+        type="text"
+        id="entradaProducto"
+        class="entrada"
+        placeholder="Escribe un producto"
+        autocomplete="off"
+      />
+      <button id="btnAgregar" class="btn">Agregar</button>
+    </div>
+
+    <!-- Aviso de error (oculto por defecto) -->
+    <p id="aviso" class="aviso" hidden></p>
+
+    <!-- Lista de productos -->
+    <ul id="listaCompras" class="lista"></ul>
+
+    <!-- Mensaje cuando la lista está vacía -->
+    <p id="mensajeVacio" class="mensaje-vacio">
+      Tu lista está vacía. Agrega tu primer producto.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
