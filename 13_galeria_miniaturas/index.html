@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de imágenes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Galería</h1>
+
+    <!-- ===== Imagen principal + título ===== -->
+    <figure class="visor">
+      <img
+        id="imagenPrincipal"
+        class="imagen-principal"
+        src="https://picsum.photos/id/1015/800/500"
+        alt="Montaña con río"
+      />
+      <figcaption id="tituloImagen" class="titulo-imagen">
+        Montaña con río
+      </figcaption>
+    </figure>
+
+    <!-- ===== Miniaturas ===== -->
+    <ul class="miniaturas" id="listaMiniaturas">
+      <li>
+        <button
+          class="miniatura activa"
+          data-src="https://picsum.photos/id/1015/800/500"
+          data-titulo="Montaña con río"
+          data-alt="Montaña con río"
+        >
+          <img src="https://picsum.photos/id/1015/200/120" alt="Montaña con río" />
+        </button>
+      </li>
+      <li>
+        <button
+          class="miniatura"
+          data-src="https://picsum.photos/id/1025/800/500"
+          data-titulo="Perro curioso"
+          data-alt="Perro curioso"
+        >
+          <img src="https://picsum.photos/id/1025/200/120" alt="Perro curioso" />
+        </button>
+      </li>
+      <li>
+        <button
+          class="miniatura"
+          data-src="https://picsum.photos/id/1039/800/500"
+          data-titulo="Cascada entre rocas"
+          data-alt="Cascada entre rocas"
+        >
+          <img src="https://picsum.photos/id/1039/200/120" alt="Cascada entre rocas" />
+        </button>
+      </li>
+      <li>
+        <button
+          class="miniatura"
+          data-src="https://picsum.photos/id/1043/800/500"
+          data-titulo="Bosque al amanecer"
+          data-alt="Bosque al amanecer"
+        >
+          <img src="https://picsum.photos/id/1043/200/120" alt="Bosque al amanecer" />
+        </button>
+      </li>
+    </ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
