@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Gestor de tareas</h1>
+
+    <!-- ===== Formulario para agregar ===== -->
+    <div class="formulario-tarea">
+      <input
+        type="text"
+        id="inputTarea"
+        class="entrada"
+        placeholder="Ej: Estudiar JavaScript"
+        autocomplete="off"
+      />
+      <select id="selectPrioridad" class="selector">
+        <option value="baja">Baja</option>
+        <option value="media" selected>Media</option>
+        <option value="alta">Alta</option>
+      </select>
+      <button id="btnAgregar" class="btn">Agregar tarea</button>
+    </div>
+
+    <p id="aviso" class="aviso" hidden></p>
+
+    <!-- ===== Contador + filtros ===== -->
+    <div class="barra-superior">
+      <span id="contadorPendientes" class="contador">0 pendientes</span>
+
+      <div class="filtros">
+        <button data-filtro="todas" class="filtro activo">Todas</button>
+        <button data-filtro="pendientes" class="filtro">Pendientes</button>
+        <button data-filtro="completadas" class="filtro">Completadas</button>
+      </div>
+    </div>
+
+    <!-- ===== Lista ===== -->
+    <ul id="listaTareas" class="lista-tareas"></ul>
+    <p id="mensajeVacio" class="mensaje-vacio">
+      No hay tareas. ¡Agrega la primera!
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
