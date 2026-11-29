@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabla de multiplicar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Generador de tabla de multiplicar</h1>
+
+    <!-- Zona de entrada -->
+    <div class="fila-entrada">
+      <input
+        type="number"
+        id="inputNumero"
+        class="entrada"
+        placeholder="Ej: 5"
+        step="any"
+        autocomplete="off"
+      />
+      <button id="btnGenerar" class="btn">Generar tabla</button>
+    </div>
+
+    <!-- Aviso de error (oculto por defecto) -->
+    <p id="aviso" class="aviso" hidden></p>
+
+    <!-- Contenedor de resultados -->
+    <div class="resultado">
+      <!-- Mensaje cuando aún no hay tabla -->
+      <p id="mensajeVacio" class="mensaje-vacio">
+        Escribe un número y presiona "Generar tabla".
+      </p>
+
+      <!--
+        La tabla empieza oculta (hidden).
+        Estructura fija: <thead> con títulos + <tbody> que se llena por JS.
+      -->
+      <table id="tablaMultiplicar" class="tabla" hidden>
+        <thead>
+          <tr>
+            <th>Operación</th>
+            <th>Resultado</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpoTabla"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

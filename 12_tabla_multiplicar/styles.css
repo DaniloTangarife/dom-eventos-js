@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: #f4f6fb;
+}
+
+.contenedor {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 460px;
+}
+
+h1 {
+  font-size: 1.35rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+/* ===== Fila de entrada ===== */
+.fila-entrada {
+  display: flex;
+  gap: 10px;
+}
+
+.entrada {
+  flex: 1;
+  padding: 12px 14px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.entrada:focus {
+  border-color: #2563eb;
+}
+
+.entrada.error {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.btn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* ===== Aviso de error ===== */
+.aviso {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+/* ===== Mensaje cuando no hay tabla ===== */
+.mensaje-vacio {
+  margin-top: 22px;
+  text-align: center;
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+/* ===== Tabla ===== */
+.tabla {
+  width: 100%;
+  margin-top: 22px;
+  border-collapse: collapse;   /* evita separación entre celdas */
+  overflow: hidden;
+  border-radius: 10px;
+  animation: aparecer 0.3s ease-out;
+}
+
+.tabla thead th {
+  background: #2563eb;
+  color: white;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.tabla tbody td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+  color: #1f2937;
+}
+
+/* Filas "cebra": las pares de un color suave */
+.tabla tbody tr:nth-child(even) {
+  background: #f3f4f6;
+}
+
+/* Quitar el borde de la última fila */
+.tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Resaltar fila al pasar el mouse */
+.tabla tbody tr:hover {
+  background: #eff6ff;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
