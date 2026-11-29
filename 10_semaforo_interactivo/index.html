@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semáforo interactivo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Semáforo interactivo</h1>
+
+    <!-- ===== Semáforo ===== -->
+    <div class="semaforo">
+      <div id="luzRoja" class="luz roja"></div>
+      <div id="luzAmarilla" class="luz amarilla"></div>
+      <div id="luzVerde" class="luz verde"></div>
+    </div>
+
+    <!-- ===== Botones ===== -->
+    <div class="botones">
+      <button id="btnRojo" class="btn btn-rojo">Rojo</button>
+      <button id="btnAmarillo" class="btn btn-amarillo">Amarillo</button>
+      <button id="btnVerde" class="btn btn-verde">Verde</button>
+    </div>
+
+    <!-- ===== Mensaje de estado ===== -->
+    <p id="mensaje" class="mensaje">Selecciona un color</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
