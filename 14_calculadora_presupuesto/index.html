@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de presupuesto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Calculadora de presupuesto</h1>
+
+    <!-- ===== Presupuesto inicial ===== -->
+    <section class="seccion">
+      <label for="inputPresupuesto" class="etiqueta">Presupuesto inicial</label>
+      <input
+        type="number"
+        id="inputPresupuesto"
+        class="entrada"
+        placeholder="Ej: 50000"
+        min="0"
+        step="any"
+      />
+    </section>
+
+    <!-- ===== Formulario de gasto ===== -->
+    <section class="seccion">
+      <h2 class="subtitulo">Agregar gasto</h2>
+
+      <div class="campo-gasto">
+        <label for="inputNombreGasto" class="etiqueta">Nombre del gasto</label>
+        <input
+          type="text"
+          id="inputNombreGasto"
+          class="entrada"
+          placeholder="Ej: Transporte"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="campo-gasto">
+        <label for="inputValorGasto" class="etiqueta">Valor</label>
+        <input
+          type="number"
+          id="inputValorGasto"
+          class="entrada"
+          placeholder="Ej: 5000"
+          min="0"
+          step="any"
+        />
+      </div>
+
+      <button id="btnAgregarGasto" class="btn">Agregar gasto</button>
+
+      <p id="avisoGasto" class="aviso" hidden></p>
+    </section>
+
+    <!-- ===== Resumen ===== -->
+    <section class="seccion">
+      <h2 class="subtitulo">Resumen</h2>
+
+      <div class="resumen">
+        <div class="resumen-item">
+          <span class="resumen-label">Presupuesto inicial</span>
+          <span id="resumenPresupuesto" class="resumen-valor">$0</span>
+        </div>
+        <div class="resumen-item">
+          <span class="resumen-label">Total gastado</span>
+          <span id="resumenGastado" class="resumen-valor">$0</span>
+        </div>
+        <div class="resumen-item resumen-restante">
+          <span class="resumen-label">Dinero restante</span>
+          <span id="resumenRestante" class="resumen-valor">$0</span>
+        </div>
+      </div>
+
+      <p id="mensajeExcedido" class="excedido" hidden>
+        Has superado tu presupuesto
+      </p>
+    </section>
+
+    <!-- ===== Lista de gastos ===== -->
+    <section class="seccion">
+      <h2 class="subtitulo">Gastos</h2>
+      <ul id="listaGastos" class="lista-gastos"></ul>
+      <p id="mensajeSinGastos" class="mensaje-vacio">
+        Aún no has agregado ningún gasto.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

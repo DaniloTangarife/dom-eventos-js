@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: #f4f6fb;
+}
+
+.contenedor {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  font-size: 1.35rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.seccion {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.seccion:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+.etiqueta {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.campo-gasto {
+  margin-bottom: 12px;
+}
+
+.entrada {
+  width: 100%;
+  padding: 11px 13px;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.entrada:focus {
+  border-color: #2563eb;
+}
+
+.entrada.error {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 4px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* ===== Aviso de error ===== */
+.aviso {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+/* ===== Resumen ===== */
+.resumen {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resumen-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border-left: 4px solid #94a3b8;
+}
+
+.resumen-label {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.resumen-valor {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1f2937;
+  transition: color 0.2s ease;
+}
+
+/* Cuando el restante es negativo */
+.resumen-restante.negativo {
+  border-left-color: #dc2626;
+  background: #fef2f2;
+}
+
+.resumen-restante.negativo .resumen-valor {
+  color: #dc2626;
+}
+
+/* ===== Mensaje de presupuesto excedido ===== */
+.excedido {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  border-radius: 8px;
+  color: #b91c1c;
+  font-weight: 600;
+  text-align: center;
+  font-size: 0.95rem;
+  animation: aparecer 0.3s ease-out;
+}
+
+/* ===== Lista de gastos ===== */
+.lista-gastos {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lista-gastos li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #f9fafb;
+  border-left: 4px solid #2563eb;
+  border-radius: 8px;
+  animation: aparecer 0.25s ease-out;
+}
+
+.lista-gastos li .gasto-nombre {
+  color: #1f2937;
+  font-weight: 500;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.lista-gastos li .gasto-valor {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  margin-left: 12px;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 0.9rem;
+  padding: 12px 0;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
