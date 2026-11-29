@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de registro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Crear cuenta</h1>
+
+    <!--
+      novalidate: desactiva la validación automática del navegador
+      para que la hagamos nosotros en JS.
+    -->
+    <form id="formRegistro" class="formulario" novalidate>
+
+      <!-- ===== Campo nombre ===== -->
+      <div class="campo">
+        <label for="nombre" class="etiqueta">Nombre</label>
+        <input
+          type="text"
+          id="nombre"
+          class="entrada"
+          placeholder="Ej: Ana Gómez"
+          autocomplete="name"
+        />
+        <span class="error" data-error-para="nombre"></span>
+      </div>
+
+      <!-- ===== Campo correo ===== -->
+      <div class="campo">
+        <label for="correo" class="etiqueta">Correo</label>
+        <input
+          type="email"
+          id="correo"
+          class="entrada"
+          placeholder="Ej: ana@mail.com"
+          autocomplete="email"
+        />
+        <span class="error" data-error-para="correo"></span>
+      </div>
+
+      <!-- ===== Campo edad ===== -->
+      <div class="campo">
+        <label for="edad" class="etiqueta">Edad</label>
+        <input
+          type="number"
+          id="edad"
+          class="entrada"
+          placeholder="Ej: 25"
+          min="1"
+        />
+        <span class="error" data-error-para="edad"></span>
+      </div>
+
+      <!-- ===== Botón submit ===== -->
+      <button type="submit" class="btn">Registrarme</button>
+
+      <!-- ===== Mensaje de éxito (oculto por defecto) ===== -->
+      <p id="mensajeExito" class="exito" hidden>
+        ¡Registro completado correctamente!
+      </p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
